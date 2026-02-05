@@ -1,0 +1,10 @@
+# ─── Python (global) ────────────────────────────────────────
+__pycache__/
+*.py[cod]
+
+# ─── arraylist/ ─────────────────────────────────────────────
+# (no extra ignores needed)
+
+# ─── forecast/ ──────────────────────────────────────────────
+forecast/venv/
+forecast/.env
